@@ -1,5 +1,10 @@
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import Header from "@/components/header";
+import StatsCards from "@/components/stats-cards";
+import PotholeMap from "@/components/pothole-map";
+import ReportForm from "@/components/report-form";
+import RecentReports from "@/components/recent-reports";
+import AnalyticsPanel from "@/components/analytics-panel";
 import { useState } from "react";
 
 export default function Dashboard() {

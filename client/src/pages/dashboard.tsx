@@ -28,10 +28,10 @@ export default function Dashboard() {
             </div>
             
             <nav className="hidden md:flex space-x-6">
-              <a href="#dashboard" className="text-primary font-medium" data-testid="link-dashboard">Dashboard</a>
-              <a href="#report" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="link-report">Report</a>
-              <a href="#map" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="link-map">Live Map</a>
-              <a href="#analytics" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="link-analytics">Analytics</a>
+              <a href="/dashboard" className="text-primary font-medium" data-testid="link-dashboard">Dashboard</a>
+              <a href="/reports" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="link-report">Reports</a>
+              <a href="/live-map" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="link-map">Live Map</a>
+              <a href="/analytics" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="link-analytics">Analytics</a>
             </nav>
             
             <div className="flex items-center space-x-3">
@@ -39,9 +39,9 @@ export default function Dashboard() {
                 <MapPin className="w-4 h-4 mr-2" />
                 Report Issue
               </Button>
-              <div className="w-8 h-8 bg-muted rounded-full flex items-center justify-center">
+              <a href="/login" className="w-8 h-8 bg-muted rounded-full flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-colors">
                 <User className="w-4 h-4 text-muted-foreground" />
-              </div>
+              </a>
             </div>
           </div>
         </div>

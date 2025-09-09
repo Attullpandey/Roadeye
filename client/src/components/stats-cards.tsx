@@ -24,11 +24,11 @@ export default function StatsCards() {
     );
   }
 
-  const stats = statistics || {
-    totalPotholes: 0,
-    repairedPotholes: 0,
-    averageRepairTime: 0,
-    predictionAccuracy: 0,
+  const stats = {
+    totalPotholes: statistics?.totalPotholes || 0,
+    repairedPotholes: statistics?.repairedPotholes || 0,
+    averageRepairTime: statistics?.averageRepairTime || 0,
+    predictionAccuracy: statistics?.predictionAccuracy || 0,
   };
 
   return (

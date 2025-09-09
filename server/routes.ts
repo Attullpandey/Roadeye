@@ -101,12 +101,11 @@ export async function registerRoutes(app: Express): Promise<Server> {
     try {
       const { riskLevel } = req.query;
       
-      let predictions;
+      let predictions: any[];
       if (riskLevel) {
         predictions = await storage.getPredictionsByRisk(riskLevel as string);
       } else {
-        // Get all predictions - would need to add this method to storage
-        predictions = [];
+        predictions = await storage.getAllPredictions();
       }
       
       res.json(predictions);

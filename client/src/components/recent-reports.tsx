@@ -64,13 +64,13 @@ export default function RecentReports() {
       <CardContent className="p-6">
         <h3 className="text-xl font-semibold text-foreground mb-4" data-testid="text-recent-reports-title">Recent Reports</h3>
         <div className="space-y-4">
-          {reports?.length === 0 ? (
+          {!Array.isArray(reports) || reports.length === 0 ? (
             <div className="text-center py-8">
               <Construction className="w-12 h-12 text-muted-foreground mx-auto mb-3" />
               <p className="text-muted-foreground">No recent reports found</p>
             </div>
           ) : (
-            reports?.map((report: any, index: number) => (
+            Array.isArray(reports) && reports.map((report: any, index: number) => (
               <div key={report.id} className="flex items-center space-x-4 p-4 bg-muted/50 rounded-lg indian-flag-border" data-testid={`report-item-${index}`}>
                 <div className={`w-12 h-12 rounded-lg flex items-center justify-center ${getSeverityColor(report.severity)}`}>
                   <Construction className="w-5 h-5" />

@@ -27,7 +27,7 @@ export default function PotholeMap({ selectedState }: PotholeMapProps) {
   };
 
   const getSeverityCount = (severity: string) => {
-    if (!potholes) return 0;
+    if (!potholes || !Array.isArray(potholes)) return 0;
     return potholes.filter((p: any) => p.severity === severity).length;
   };
 
@@ -71,7 +71,7 @@ export default function PotholeMap({ selectedState }: PotholeMapProps) {
             </div>
             
             {/* Pothole markers positioned across the state */}
-            {potholes?.map((pothole: any, index: number) => (
+            {Array.isArray(potholes) && potholes.map((pothole: any, index: number) => (
               <div
                 key={pothole.id}
                 className={`pothole-marker ${getSeverityColor(pothole.severity)}`}

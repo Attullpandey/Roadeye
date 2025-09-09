@@ -18,6 +18,7 @@ export interface IStorage {
   // Prediction operations
   getPrediction(id: string): Promise<Prediction | undefined>;
   getPredictionsByRisk(riskLevel: string): Promise<Prediction[]>;
+  getAllPredictions(): Promise<Prediction[]>;
   createPrediction(prediction: InsertPrediction): Promise<Prediction>;
   
   // Analytics
@@ -156,6 +157,9 @@ export class MemStorage implements IStorage {
       status: "reported",
       createdAt: now,
       updatedAt: now,
+      description: insertPothole.description || null,
+      imageUrl: insertPothole.imageUrl || null,
+      reportedBy: insertPothole.reportedBy || null,
     };
     this.potholes.set(id, pothole);
     return pothole;
@@ -187,6 +191,9 @@ export class MemStorage implements IStorage {
       id,
       potholeId: null,
       createdAt: new Date(),
+      description: insertReport.description || null,
+      imageUrl: insertReport.imageUrl || null,
+      reporterName: insertReport.reporterName || null,
     };
     this.reports.set(id, report);
     return report;
@@ -208,11 +215,17 @@ export class MemStorage implements IStorage {
       ...insertPrediction,
       id,
       createdAt: new Date(),
+      predictedDate: insertPrediction.predictedDate || null,
+      factors: insertPrediction.factors || null,
     };
     this.predictions.set(id, prediction);
     return prediction;
   }
 
+  async getAllPredictions(): Promise<Prediction[]> {
+    return Array.from(this.predictions.values());
+  }
+  
   async getStatistics(): Promise<{
     totalPotholes: number;
     repairedPotholes: number;

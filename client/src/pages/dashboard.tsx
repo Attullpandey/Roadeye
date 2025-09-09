@@ -5,6 +5,7 @@ import PotholeMap from "@/components/pothole-map";
 import ReportForm from "@/components/report-form";
 import RecentReports from "@/components/recent-reports";
 import AnalyticsPanel from "@/components/analytics-panel";
+import { Construction } from "lucide-react";
 import { useState } from "react";
 
 export default function Dashboard() {

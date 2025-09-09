@@ -272,6 +272,72 @@ button {
   font-weight: 500;
 }
 
+/* Colored bold text styling */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: bold;
+}
+
+.text-orange-600 {
+  color: #ea580c !important;
+  font-weight: bold;
+}
+
+.text-green-600 {
+  color: #16a34a !important;
+  font-weight: bold;
+}
+
+.text-blue-600 {
+  color: #2563eb !important;
+  font-weight: bold;
+}
+
+.text-red-600 {
+  color: #dc2626 !important;
+  font-weight: bold;
+}
+
+.text-yellow-600 {
+  color: #ca8a04 !important;
+  font-weight: bold;
+}
+
+.text-purple-600 {
+  color: #9333ea !important;
+  font-weight: bold;
+}
+
+.text-indigo-600 {
+  color: #4338ca !important;
+  font-weight: bold;
+}
+
+/* Additional colored text variants */
+.text-orange-700 {
+  color: #c2410c !important;
+  font-weight: bold;
+}
+
+.text-green-700 {
+  color: #15803d !important;
+  font-weight: bold;
+}
+
+.text-red-700 {
+  color: #b91c1c !important;
+  font-weight: bold;
+}
+
+.text-yellow-700 {
+  color: #a16207 !important;
+  font-weight: bold;
+}
+
+/* Ensure bold text is visible in all contexts */
+strong, b, .font-bold, .font-semibold {
+  font-weight: bold !important;
+}
+
 .bg-secondary {
   background: hsl(var(--secondary)) !important;
 }

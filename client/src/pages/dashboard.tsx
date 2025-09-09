@@ -50,22 +50,22 @@ export default function Dashboard() {
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* Hero Section with Stats */}
         <section className="mb-8">
-          <div className="indian-gradient rounded-lg p-6 mb-6 text-white">
+          <div className="indian-gradient rounded-lg p-8 mb-6 text-white shadow-xl">
             <div className="flex flex-col md:flex-row justify-between items-start md:items-center">
               <div>
-                <h2 className="text-3xl font-bold mb-2" data-testid="text-welcome-heading">स्वागत है! Welcome to RoadWatch India</h2>
-                <p className="text-white/90 text-lg">AI-powered pothole detection for safer Indian roads</p>
+                <h2 className="text-4xl font-bold mb-3 text-white drop-shadow-lg" data-testid="text-welcome-heading">स्वागत है! Welcome to RoadWatch India</h2>
+                <p className="text-white text-xl font-medium drop-shadow-md">AI-powered pothole detection for safer Indian roads</p>
               </div>
-              <div className="mt-4 md:mt-0">
+              <div className="mt-6 md:mt-0">
                 <Select value={selectedState} onValueChange={setSelectedState}>
-                  <SelectTrigger className="bg-white/20 border-white/30 text-white" data-testid="select-state">
+                  <SelectTrigger className="bg-white border-2 border-white text-gray-900 font-semibold min-w-[200px] h-12" data-testid="select-state">
                     <SelectValue placeholder="Select State" />
                   </SelectTrigger>
-                  <SelectContent>
-                    <SelectItem value="Maharashtra">Maharashtra</SelectItem>
-                    <SelectItem value="Karnataka">Karnataka</SelectItem>
-                    <SelectItem value="Tamil Nadu">Tamil Nadu</SelectItem>
-                    <SelectItem value="Delhi">Delhi</SelectItem>
+                  <SelectContent className="bg-white border-2 border-gray-200">
+                    <SelectItem value="Maharashtra" className="text-gray-900 hover:bg-orange-50">Maharashtra</SelectItem>
+                    <SelectItem value="Karnataka" className="text-gray-900 hover:bg-orange-50">Karnataka</SelectItem>
+                    <SelectItem value="Tamil Nadu" className="text-gray-900 hover:bg-orange-50">Tamil Nadu</SelectItem>
+                    <SelectItem value="Delhi" className="text-gray-900 hover:bg-orange-50">Delhi</SelectItem>
                   </SelectContent>
                 </Select>
               </div>

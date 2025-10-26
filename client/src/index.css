@@ -256,7 +256,7 @@
 .indian-gradient h2,
 .indian-gradient p {
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5) !important;
-  color: white !important;
+  color: black !important;
 }
 
 /* Form styling improvements */
